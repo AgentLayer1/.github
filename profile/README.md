@@ -1,7 +1,7 @@
 <!--
   GitHub Profile README for: AgentLayer (org)
   Place this file at: .github/profile/README.md  (in repo: AgentLayer1/.github)
-  Ordering mirrors agentlayer.one (home, platform, /dev)
+  The company profile: mission, how we work, what we build in the open. The sales story lives on agentlayer.one.
 -->
 
 <div align="center">
@@ -13,86 +13,83 @@
 ### The platform agents run on.
 
 <p>
-  <samp>Industries built for agents. Forward-deployed engineering.</samp>
+  <samp>Agent-ready teams. Open-source agents. Forward-deployed engineering.</samp>
 </p>
 
 <br/>
 
 <a href="https://agentlayer.one"><img alt="agentlayer.one" src="https://img.shields.io/badge/website-agentlayer.one-0a0a0b?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="https://studio.agentlayer.one"><img alt="studio (live)" src="https://img.shields.io/badge/studio-live%20demo-c6f432?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="https://agentlayer.one/dev"><img alt="developers" src="https://img.shields.io/badge/developers-%40agentlayer%2F%2A-2a2a2a?style=for-the-badge&labelColor=2a2a2a" /></a>
+<a href="https://agentlayer.one/oppi"><img alt="meet oppi" src="https://img.shields.io/badge/meet-oppi-c6f432?style=for-the-badge&labelColor=2a2a2a" /></a>
+<a href="https://agentlayer.one/docs"><img alt="docs" src="https://img.shields.io/badge/docs-agentlayer.one%2Fdocs-2a2a2a?style=for-the-badge&labelColor=2a2a2a" /></a>
 <a href="https://github.com/AgentLayer1/agentlayer-agent"><img alt="agentlayer-agent" src="https://img.shields.io/badge/agentlayer--agent-open%20source-c6f432?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="mailto:contact@agentlayer.one"><img alt="contact" src="https://img.shields.io/badge/contact-contact%40agentlayer.one-2a2a2a?style=for-the-badge&labelColor=2a2a2a" /></a>
+<a href="https://agentlayer.one/#contact"><img alt="contact" src="https://img.shields.io/badge/contact-agentlayer.one-2a2a2a?style=for-the-badge&labelColor=2a2a2a" /></a>
 
 <br/>
 <br/>
 
 </div>
 
-> Frontier models are already smart. The interesting problem is making agents safe, auditable, and useful inside organizations that have rules, regulators, and customers.
+> Agentic coding changes how software gets built. We set up the repos, toolchain, context and rails teams need to ship in the agentic era, working inside the team until agents are the default.
 
 ---
 
 ## 🧭 About
 
-**AgentLayer** is a platform company building the enterprise AI Agent Orchestration Platform for industries that were never built for the agentic world. One product, one engagement model, one recurring monthly contract. Forward-deployed engineering is in the price.
+**AgentLayer** exists to help every team become AI-native. Agents are changing how work gets done, and software first. The teams that pull ahead won't be the ones with the most headcount or the newest model, but the ones whose agents know their work, follow their rules, and get better every week.
+
+We build that layer in the open, on the agent tools and standards teams already use, and we work inside teams as forward-deployed engineers until shipping with agents is simply how they ship.
 
 ---
 
 ## ⚙️ The Engine
 
-The foundational layer. Six platform-core capabilities, productized as the engine every deployment runs on.
+The foundational layer. Six capabilities every AgentLayer agent runs on, on whichever host a team already uses.
 
 | Capability | What it does |
 |---|---|
-| 🧠 **Orchestration** | Agent loop, tool dispatch, multi-step planning, lifecycle and state handoff |
-| 🔐 **Identity & Access** | Principal-vs-agent action delegation, KYA (Know-Your-Agent), credential scoping |
-| 📜 **Compliance & Audit** | Append-only action logs, attribution, replay, citations on retrieval, regulator-aware |
-| 🔁 **Workflow** | Stateful multi-step workflows, human-in-the-loop checkpoints, approval routing |
-| 🔭 **Observability** | Heartbeat health, task lineage, session state, agent-action traceability |
-| 🛡️ **Governance** | Policy framework, sovereignty controls, jurisdictional grounding |
+| 🧠 **Memory** | Every session captured, compiled into plain files, and loaded back before the next prompt. Change models, keep the brain |
+| 📜 **Rules & Rails** | A manual in every home and every repo, permission rules, and hooks that refuse what shouldn't run |
+| 🛠️ **Skills** | 35+ skills with 100+ playbooks: briefings, planning, research, engineering, review, support |
+| 🔌 **Tools** | 80+ MCP tools, and opt-in packs that switch on with a key: GitHub, databases, a browser, Slack, helpdesk |
+| 🔭 **Observability** | One dashboard and a live sidebar: every session, project, report and goal, and who is waiting on whom |
+| 🛡️ **Governance** | A question before anything irreversible, keys the agent's own tools can't read, and a git history of everything it knows |
 
 ---
 
-## 🧩 Agentic Primitives
+## 🧩 Open Source
 
-The enabling layer. The **`@agentlayer/*`** packages are open-source primitives extracted from production. Each one is a focused pattern proven against real regulated-industry workloads, then absorbed into the engine that powers every AgentLayer deployment. Engineering teams can engage these primitives directly. No contract, no signup, just code.
+The enabling layer. What we build once, every team gets: the general-purpose tools from our work ship here, free. No contract, no signup, just code.
 
-| Package | Pattern | Status |
+| Project | What it is | Status |
 |---|---|---|
-| **`@agentlayer/orchestration`** | Agent loop, tool dispatch, planning, lifecycle, state handoff | 🛠️ In preparation |
-| **`@agentlayer/identity`** | Principal-vs-agent delegation, KYA, scoped credentials | 🛠️ In preparation |
-| **`@agentlayer/audit`** | Append-only logs, attribution, replay, citations | 🛠️ In preparation |
-| **`@agentlayer/observability`** | Heartbeat health, task lineage, session state, traceability | 🛠️ In preparation |
-| **`agentlayer-agent`** | Turns Claude Code, Codex or Antigravity into an agent that remembers your work, in a folder you own. Knowledge pipeline, tasks, heartbeat, skill packs | 🟢 [Open source](https://github.com/AgentLayer1/agentlayer-agent) · In production |
-| **`@agentlayer/studio`** | The operator surface. Activity feed, agents, tasks, timeline, audit, approvals | 🟡 Live prototype. Closed commercial |
+| **[`agentlayer-agent`](https://github.com/AgentLayer1/agentlayer-agent)** | Turns Claude Code, Codex or Antigravity into an agent that remembers your work, in a folder you own | 🟢 Apache-2.0 · In production |
+| **[`cmux-custom-manager`](https://github.com/AgentLayer1/cmux-custom-manager)** | Every coding agent running in [cmux](https://cmux.com), sorted by what needs you. One file, no setup | 🟢 MIT |
+| **[`vscode-cmux-open`](https://github.com/AgentLayer1/vscode-cmux-open)** | Right-click any folder in VS Code and open it as a cmux workspace | 🟢 MIT · [Marketplace](https://marketplace.visualstudio.com/items?itemName=agentlayer.cmux-open-workspace) |
 
-<div align="center"><sub>Closed patterns stay proprietary. Open primitives compose.</sub></div>
+<div align="center"><sub>Built on <a href="https://modelcontextprotocol.io">MCP</a>, <a href="https://agents.md">AGENTS.md</a>, <a href="https://playwright.dev">Playwright</a>, <a href="https://mermaid.js.org">Mermaid</a> and <a href="https://github.com/cursor/plugins/tree/main/pstack">pstack</a>. Thank you.</sub></div>
 
 ---
 
-## 🚀 Deployment Patterns
-
-Every customer engagement deploys across one or more of these orthogonal surfaces. All supervised through **AgentLayer Studio**.
+## 🚀 How We Work
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🧑‍💻 Internal-team agents
-Engineering, ops, finance, back-office teams operating at AI multiples. The [`agentlayer-agent`](https://github.com/AgentLayer1/agentlayer-agent) pattern, configured for the customer's organization.
+### 🌱 Built in the open
+The agent is free and open source, on the hosts and standards teams already use. Nothing to fork, nothing to lock in.
 
 </td>
 <td width="33%" valign="top">
 
-### 📞 Customer-facing agents
-Support, onboarding, account management. Audit-trailed, human-in-the-loop on consequential decisions.
+### 🧑‍💻 Deployed inside teams
+Forward-deployed engineers work in a team's own repos, measured against its own baseline, until agents are part of how it ships.
 
 </td>
 <td width="33%" valign="top">
 
-### 🤝 Agent-as-customer
-Autonomous agents transacting with the business. AgentPay is the leading instance, on a regulated payments rail.
+### 🔁 Given back
+Every engagement leaves tools behind. The general ones go into the open-source agent, so the next team starts further ahead.
 
 </td>
 </tr>
@@ -102,29 +99,30 @@ Autonomous agents transacting with the business. AgentPay is the leading instanc
 
 ## 🏭 Industry Modules
 
-The application layer. Each module is a deployable, industry-tuned configuration on the same engine. Customer-facing brand, structurally the same platform.
+The application layer. The same agent, tuned to a sector: the capabilities, skills and regulatory knowledge one industry needs, deployed per team on the same engine.
 
-| Module | Brand | Industry | Status |
-|---|---|---|---|
-| `agent-fintech` | 💸 **AgentPay** | Payments, financial operations, fintech | 🟡 In progress |
-| `agent-gov` | 🏛️ **AgentGov** | Government, public-sector, RFP response | Engagement open |
-| `agent-edu` | 🎓 **AgentEdu** | Education ops, registrar, admissions, student services | Engagement open |
-| `agent-health` | 🩺 **AgentHealth** | Healthcare operations, clinician-augmenting | Engagement open |
-| `agent-legal` | ⚖️ **AgentLegal** | Legal work, citation-disciplined, lawyer-augmenting | Engagement open |
-| `agent-stay` | 🏨 **AgentStay** | Hospitality operations, operator-augmenting | Engagement open |
+| Module | Brand | Industry |
+|---|---|---|
+| [`finance`](https://agentlayer.one/module/finance) | 💸 **AgentPay** | Payments, financial operations, fraud and compliance |
+| [`gov`](https://agentlayer.one/module/gov) | 🏛️ **AgentGov** | Permits, citizen services, inter-agency workflows |
+| [`health`](https://agentlayer.one/module/health) | 🩺 **AgentHealth** | Healthcare operations and clinical administration |
+| [`legal`](https://agentlayer.one/module/legal) | ⚖️ **AgentLegal** | Lawyer-augmenting, citation-disciplined, privileged by default |
+| [`stay`](https://agentlayer.one/module/stay) | 🏨 **AgentStay** | Boutique hotels, resorts, food and beverage |
 
 ---
 
-## 🎛️ AgentLayer Studio
+## 🐙 Meet Oppi
 
-> **The operator surface of the platform. Live today.**
-> [studio.agentlayer.one](https://studio.agentlayer.one)
+<img align="right" width="150" alt="Oppi, the AgentLayer octopus" src="https://raw.githubusercontent.com/AgentLayer1/agentlayer-agent/main/assets/oppi-avatar.png" />
 
-One screen showing every agent in the organization. What they're doing, what's queued for human review, what's complete, how they hand work to one another. The control plane for non-engineers: operators, executives, ops leads, supervisors.
+> **AgentLayer's face. Every agent wakes up as Oppi.**
+> [agentlayer.one/oppi](https://agentlayer.one/oppi)
 
-<sub>Activity feed · Agents · Kanban + List · Timeline · Audit trail · Approvals queue · Notifications · Light and dark themes · Multi-tenant context · Real-time streaming</sub>
+An octopus keeps many arms busy at once with one brain behind them. That is the agent: many jobs in flight, one memory of all of them. Teams rename it whatever they like; Oppi is just who shows up first.
 
-Studio is shipped under the same Enterprise Platform Contract. The way the AWS Console is part of AWS.
+<sub>Many arms · One brain · Plain files · Any host · Yours to keep</sub>
+
+<br clear="right"/>
 
 ---
 
@@ -132,15 +130,14 @@ Studio is shipped under the same Enterprise Platform Contract. The way the AWS C
 
 ```ts
 type AgentLayerStack = {
-  models:     ['Claude (Anthropic) · default', 'GPT, Gemini · fallback'];
-  runtime:    ['Bun + TypeScript', 'LangGraph', 'Anthropic Agent SDK'];
-  agents:     ['Tool use', 'Planners + routers', 'Sub-agent orchestration', 'Memory: short/episodic/semantic'];
-  retrieval:  ['Hybrid (BM25 + dense)', 'pgvector', 're-ranking', 'citation-aware'];
-  evals:      ['Golden sets', 'LLM-as-judge', 'trace diffing', 'cost + latency budgets'];
-  data:       ['PostgreSQL', 'Redis'];
-  cloud:      ['AWS', 'Kubernetes', 'multi-region'];
-  frontend:   ['Next.js 16', 'React 19', 'Tailwind CSS 4', '@agentlayer/ui'];
-  payments:   ['x402', 'ERC-8183', 'ERC-8004', 'EIP-7702', 'Polygon · Arbitrum'];
+  models:     ['Claude', 'GPT', 'Gemini', 'open-weights · coming'];
+  hosts:      ['Claude Code', 'Codex', 'Antigravity'];
+  protocols:  ['MCP', 'AGENTS.md', 'Agent Skills'];
+  runtime:    ['Bun + TypeScript', 'Playwright'];
+  brain:      ['Markdown + YAML frontmatter', 'git', 'Obsidian-compatible'];
+  surfaces:   ['HTML dashboard', 'cmux sidebar'];
+  web:        ['Next.js 16', 'React 19', 'Tailwind CSS 4'];
+  platforms:  ['macOS', 'Linux', 'Windows'];
 };
 ```
 
@@ -148,11 +145,12 @@ type AgentLayerStack = {
 
 ## 🧱 Engineering Principles
 
-- **Orchestration over framework.** Patterns that compose with the language and tooling teams already use. No lock-in.
-- **Audit trail by default.** Every agent action attributable, replayable, reviewable.
-- **Observability first.** Heartbeat health, task lineage, session state. All surfaced.
+- **Context outlives the model.** Models change every quarter. What a team knows shouldn't reset with them.
+- **Plain files you own.** An agent's memory is files you can read, diff and take with you. No lock-in.
+- **Standards over inventions.** MCP, AGENTS.md, skills and each host's own plugin system. Where a convention exists, we use it as written.
+- **Guards over guidelines.** A rule an agent might forget is a hope. A hook that refuses is a guarantee.
 - **Human-in-the-loop is a feature.** Designed-in approval points, not bolted-on guardrails. A core capability, not a fallback.
-- **Autonomy is earned, not assumed.** Agents prove themselves through evals before they earn longer leashes.
+- **Autonomy is earned, not assumed.** Agents prove themselves on a team's own numbers before they earn longer leashes.
 
 ---
 
@@ -164,20 +162,20 @@ type AgentLayerStack = {
 <td><a href="https://agentlayer.one">agentlayer.one</a></td>
 </tr>
 <tr>
-<td>🎛️ <strong>Studio (live)</strong></td>
-<td><a href="https://studio.agentlayer.one">studio.agentlayer.one</a></td>
+<td>🐙 <strong>Meet Oppi</strong></td>
+<td><a href="https://agentlayer.one/oppi">agentlayer.one/oppi</a></td>
 </tr>
 <tr>
-<td>🛠️ <strong>Developers</strong></td>
-<td><a href="https://agentlayer.one/dev">agentlayer.one/dev</a></td>
+<td>🛠️ <strong>Docs</strong></td>
+<td><a href="https://agentlayer.one/docs">agentlayer.one/docs</a></td>
 </tr>
 <tr>
-<td>🏢 <strong>Engage</strong></td>
-<td><a href="https://agentlayer.one/engage">agentlayer.one/engage</a></td>
+<td>📝 <strong>Insights</strong></td>
+<td><a href="https://agentlayer.one/insights">agentlayer.one/insights</a></td>
 </tr>
 <tr>
 <td>💬 <strong>Contact</strong></td>
-<td><a href="mailto:contact@agentlayer.one">contact@agentlayer.one</a></td>
+<td><a href="https://agentlayer.one/#contact">agentlayer.one/#contact</a></td>
 </tr>
 </table>
 
@@ -190,6 +188,6 @@ type AgentLayerStack = {
 <br/>
 <br/>
 
-<sub>© AgentLayer</sub>
+<sub>© AgentLayer · Built in Cyberjaya, Malaysia</sub>
 
 </div>
