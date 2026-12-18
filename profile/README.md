@@ -6,9 +6,7 @@
 
 <div align="center">
 
-<br/>
-
-# AgentLayer
+<img alt="AgentLayer" src="https://raw.githubusercontent.com/AgentLayer1/.github/main/profile/banner.png" width="100%" />
 
 ### The platform agents run on.
 
@@ -18,11 +16,11 @@
 
 <br/>
 
-<a href="https://agentlayer.one"><img alt="agentlayer.one" src="https://img.shields.io/badge/website-agentlayer.one-0a0a0b?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="https://agentlayer.one/oppi"><img alt="meet oppi" src="https://img.shields.io/badge/meet-oppi-c6f432?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="https://agentlayer.one/docs"><img alt="docs" src="https://img.shields.io/badge/docs-agentlayer.one%2Fdocs-2a2a2a?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="https://github.com/AgentLayer1/agentlayer-agent"><img alt="agentlayer-agent" src="https://img.shields.io/badge/agentlayer--agent-open%20source-c6f432?style=for-the-badge&labelColor=2a2a2a" /></a>
-<a href="https://agentlayer.one/#contact"><img alt="contact" src="https://img.shields.io/badge/contact-agentlayer.one-2a2a2a?style=for-the-badge&labelColor=2a2a2a" /></a>
+<a href="https://agentlayer.one"><img alt="agentlayer.one" src="https://img.shields.io/badge/website-agentlayer.one-090810?style=for-the-badge&labelColor=1C1830" /></a>
+<a href="https://agentlayer.one/oppi"><img alt="meet oppi" src="https://img.shields.io/badge/meet-oppi-7740EF?style=for-the-badge&labelColor=1C1830" /></a>
+<a href="https://agentlayer.one/docs"><img alt="docs" src="https://img.shields.io/badge/docs-agentlayer.one%2Fdocs-1C1830?style=for-the-badge&labelColor=1C1830" /></a>
+<a href="https://github.com/AgentLayer1/agentlayer-agent"><img alt="agentlayer-agent" src="https://img.shields.io/badge/agentlayer--agent-open%20source-7740EF?style=for-the-badge&labelColor=1C1830" /></a>
+<a href="https://agentlayer.one/#contact"><img alt="contact" src="https://img.shields.io/badge/contact-agentlayer.one-1C1830?style=for-the-badge&labelColor=1C1830" /></a>
 
 <br/>
 <br/>
